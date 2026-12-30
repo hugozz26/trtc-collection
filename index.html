@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRTC Season 1 — Trading Card Gallery (29/30 Spoiler-Free)</title>
+  <meta name="description" content="Complete Season 1 gallery of Trial Reel Trading Cards (1–29/30, Mythical #30 kept spoiler-free)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="pill-row">
+        <span class="pill pill-lime">SEASON ONE • ARCHIVE</span>
+        <span class="pill pill-subtle">SPOILER-FREE MYTHICAL 🔒</span>
+      </div>
+      <h1>Trial Reel Trading Cards</h1>
+      <p class="subtitle">
+        A collector’s binder featuring all <strong>29/30</strong> Season 1 critters created by
+        <a href="https://www.instagram.com/johncobb.media/" target="_blank" rel="noopener">@johncobb.media</a> &amp;
+        <a href="https://www.instagram.com/rachael_cobb_/" target="_blank" rel="noopener">@rachael_cobb_</a>.
+        Card <strong>#30 (Mythical)</strong> is intentionally hidden so hunters can solve the finale spoiler-free.
+      </p>
+
+      <div class="stats-bar">
+        <div class="stat-item">
+          <span class="stat-value">29<span class="stat-dim">/30</span></span>
+          <span class="stat-label">Revealed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-value c-common">13</span>
+          <span class="stat-label">Common</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value c-uncommon">8</span>
+          <span class="stat-label">Uncommon</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value c-rare">5</span>
+          <span class="stat-label">Rare</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value c-legendary">3</span>
+          <span class="stat-label">Legendary</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value c-mythical">1</span>
+          <span class="stat-label">Mythical 🔒</span>
+        </div>
+      </div>
+
+      <div class="progress-wrap" aria-label="Collection progress: 29 of 30 revealed">
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 96.67%"></div>
+        </div>
+        <span class="progress-caption">29/30 Public • #30 Locked (No Spoilers)</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filter and search cards">
+      <div class="filter-tabs" role="tablist">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">All <span>30</span></button>
+        <button class="tab" data-filter="Common" role="tab" aria-selected="false">Common <span>13</span></button>
+        <button class="tab" data-filter="Uncommon" role="tab" aria-selected="false">Uncommon <span>8</span></button>
+        <button class="tab" data-filter="Rare" role="tab" aria-selected="false">Rare <span>5</span></button>
+        <button class="tab" data-filter="Legendary" role="tab" aria-selected="false">Legendary <span>3</span></button>
+        <button class="tab" data-filter="Mythical" role="tab" aria-selected="false">Mythical <span>1</span></button>
+      </div>
+
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.5-3.5"></path>
+        </svg>
+        <input id="searchInput" type="search" placeholder="Search by name, #number, or timestamp..." autocomplete="off" />
+      </div>
+    </section>
+
+    <section id="cardGrid" class="card-grid" aria-live="polite"></section>
+
+    <div id="emptyState" class="empty-state hidden">
+      <p>No cards match your filter. Try clearing the search.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        Fan archive curated by <strong>Hugo</strong> (Season 1 30/30 finisher 🇧🇷). All artwork belongs to
+        <a href="https://www.instagram.com/trialreeltradingcards/" target="_blank" rel="noopener">@trialreeltradingcards</a> /
+        <a href="https://www.instagram.com/johncobb.media/" target="_blank" rel="noopener">@johncobb.media</a>.
+      </p>
+      <p class="footer-links">
+        <a href="https://youtu.be/YKsDa0wXdzE" target="_blank" rel="noopener">Watch “The Place in the Painting” ↗</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lightbox-backdrop" data-close="true"></div>
+    <div class="lightbox-content">
+      <button class="lb-close" id="lbClose" aria-label="Close modal">✕</button>
+      <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous card">‹</button>
+      <button class="lb-nav lb-next" id="lbNext" aria-label="Next card">›</button>
+
+      <div class="lb-media-wrap" id="lbMediaWrap"></div>
+
+      <div class="lb-meta">
+        <div class="lb-meta-top">
+          <span id="lbNumber" class="mono-tag">#01/30</span>
+          <span id="lbRarity" class="rarity-badge">Common</span>
+          <span id="lbTimestamp" class="mono-tag">09:20</span>
+        </div>
+        <h2 id="lbTitle">Floppy Fish</h2>
+        <p id="lbNote" class="lb-note"></p>
+        <div class="lb-actions">
+          <a id="lbDocLink" class="btn-doc" href="#" target="_blank" rel="noopener">
+            Jump to timestamp in documentary ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
